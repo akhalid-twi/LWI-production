@@ -105,12 +105,12 @@ syn_event_Central_H-L-L-H_c0048_SM3_BF1_Base,SUCCESS,15.136388888888888,0.0,,275
 syn_event_Central_H-L-L-H_c0051_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 07:01,,,,,,,,,,,,AWS
 syn_event_Central_H-L-L-H_c0057_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 07:01,,,,,,,,,,,,AWS
 syn_event_Central_H-L-L-H_c0060_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 07:01,,,,,,,,,,,,AWS
-syn_event_Central_H-L-L-H_c0066_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 07:01,,,,,,,,,,,,AWS
+syn_event_Central_H-L-L-H_c0066_SM3_BF1_Base,SUCCESS,15.800277777777778,0.0,post-proc incomplete,268880.0,0.1406,17.51,Nov 28 07:09,Nov 28 22:57,,,,,,,,,,,AWS
 syn_event_Central_H-L-L-H_c0067_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 07:18,,,,,,,,,,,,AWS
 syn_event_Central_H-L-L-H_c0069_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 07:18,,,,,,,,,,,,AWS
 syn_event_Central_H-L-L-H_c0075_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 07:18,,,,,,,,,,,,AWS
 syn_event_Central_H-L-L-H_c0077_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 07:18,,,,,,,,,,,,AWS
-syn_event_Central_H-L-L-H_c0078_SM3_BF1_Base,SUCCESS,15.068055555555556,0.0,post-proc incomplete,287770.0,0.1473,22.19,Nov 28 07:37,Nov 28 22:41,,,,,,,,,,,AWS
+syn_event_Central_H-L-L-H_c0078_SM3_BF1_Base,SUCCESS,15.068055555555556,0.0,,287770.0,0.1473,22.19,Nov 28 07:37,Nov 28 22:41,,,,,,,,,,,AWS
 syn_event_Central_H-L-L-L_c0011_SM3_BF1_Base,Not started,,0.0,,,,,,,,,,,,,,,,,-
 syn_event_Central_H-L-L-L_c0012_SM3_BF1_Base,Not started,,0.0,,,,,,,,,,,,,,,,,-
 syn_event_Central_H-L-L-L_c0014_SM3_BF1_Base,Not started,,0.0,,,,,,,,,,,,,,,,,-
@@ -251,7 +251,7 @@ syn_event_Central_H-L-L-L_c0358_SM3_BF1_Base,SUCCESS,6.338611111111111,0.0,,1526
 syn_event_Central_H-L-L-L_c0359_SM3_BF1_Base,SUCCESS,6.4775,0.0,,113833.0,0.1004,17.51,Nov 25 21:49,Nov 26 04:17,,,,,,,,,,,AWS
 syn_event_Central_H-L-L-L_c0360_SM3_BF1_Base,SUCCESS,5.920833333333333,0.0,,122660.0,0.1063,17.51,Nov 25 21:49,Nov 26 03:45,,,,,,,,,,,AWS
 syn_event_Central_H-L-L-L_c0383_SM3_BF1_Base,Not started,,0.0,,,,,,,,,,,,,,,,,-
-syn_event_Central_L-H-H-H_c0002_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 07:29,,,,,,,,,,,,AWS
+syn_event_Central_L-H-H-H_c0002_SM3_BF1_Base,SUCCESS,15.193611111111112,0.0,post-proc incomplete,250360.0,0.1229,22.04,Nov 28 07:37,Nov 28 22:48,,,,,,,,,,,AWS
 syn_event_Central_L-H-H-H_c0004_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 07:29,,,,,,,,,,,,AWS
 syn_event_Central_L-H-H-H_c0007_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 07:29,,,,,,,,,,,,AWS
 syn_event_Central_L-H-H-H_c0009_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 07:50,,,,,,,,,,,,AWS
