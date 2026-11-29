@@ -96,7 +96,7 @@ SCENARIOS = {
         "start_date": datetime(2026, 11, 15),
         "completion_date_projected": datetime(2026, 12, 5),
         "completion_date_actual": datetime(2026, 12, 5),
-        "total_simulations": 10000,  # all non-TC regions; per-region targets in REGION_TOTALS
+        "total_simulations": 10277,  # all non-TC regions; per-region targets in REGION_TOTALS
     },
 
 }
@@ -294,7 +294,7 @@ remaining = max(total_simulations - completed_simulations, 0)
 progress_percent = min(completed_simulations / total_simulations * 100, 100) if total_simulations else 0
 
 # storms per region in the non-TC production (dropped storms excluded)
-REGION_TOTALS = {"West": 2077, "Northeast": 2014, "Central": 3005, "Southeast": 3000}   # Southeast: approximate until generated
+REGION_TOTALS = {"West": 2077, "Northeast": 2014, "Central": 3005, "Southeast": 3181}
 REGION_RE = r"syn_event_([A-Za-z]+)_"
 non_tc = scenario_cfg.get("category") == "Non-Tropical Cyclones" and "Directory" in dfc.columns
 region_of = (dfc["Directory"].astype(str).str.extract(REGION_RE, expand=False).fillna("Other")
