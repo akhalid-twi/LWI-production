@@ -345,13 +345,13 @@ syn_event_Central_L-H-L-H_c0065_SM3_BF1_Base,SUCCESS,5.626944444444445,0.0,,1148
 syn_event_Central_L-H-L-H_c0066_SM3_BF1_Base,SUCCESS,5.683055555555556,0.0,,115057.0,0.09921,17.51,Nov 25 21:46,Nov 26 03:27,,,,,,,,,,,AWS
 syn_event_Central_L-H-L-H_c0068_SM3_BF1_Base,SUCCESS,5.695833333333334,0.0,,114848.0,0.104,17.51,Nov 25 21:50,Nov 26 03:31,,,,,,,,,,,AWS
 syn_event_Central_L-H-L-H_c0070_SM3_BF1_Base,Failed,,0.0,Disk quota / HDF write error,,,,Nov 27 19:58,Nov 28 04:32,,,,,,,,,,,AWS
-syn_event_Central_L-H-L-H_c0071_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 13:36,,,,,,,,,,,,AWS
-syn_event_Central_L-H-L-H_c0072_SM3_BF1_Base,SUCCESS,16.334722222222222,0.0,post-proc incomplete,261498.0,0.1137,17.51,Nov 28 13:44,Nov 29 06:04,,,,,,,,,,,AWS
+syn_event_Central_L-H-L-H_c0071_SM3_BF1_Base,SUCCESS,16.755555555555556,0.0,post-proc incomplete,258321.0,0.1106,22.31,Nov 28 13:44,Nov 29 06:29,,,,,,,,,,,AWS
+syn_event_Central_L-H-L-H_c0072_SM3_BF1_Base,SUCCESS,16.334722222222222,0.0,,261498.0,0.1137,17.51,Nov 28 13:44,Nov 29 06:04,,,,,,,,,,,AWS
 syn_event_Central_L-H-L-H_c0078_SM3_BF1_Base,SUCCESS,16.063055555555557,0.0,,260338.0,0.1247,22.28,Nov 28 13:44,Nov 29 05:47,,,,,,,,,,,AWS
 syn_event_Central_L-H-L-H_c0080_SM3_BF1_Base,SUCCESS,5.539166666666667,0.0,,120839.0,0.1066,17.51,Nov 25 21:50,Nov 26 03:22,,,,,,,,,,,AWS
 syn_event_Central_L-H-L-H_c0081_SM3_BF1_Base,SUCCESS,5.286111111111111,0.0,,123334.0,0.1016,21.87,Nov 25 21:50,Nov 26 03:08,,,,,,,,,,,AWS
 syn_event_Central_L-H-L-H_c0082_SM3_BF1_Base,SUCCESS,5.356944444444444,0.0,,113498.0,0.106,17.51,Nov 25 21:45,Nov 26 03:06,,,,,,,,,,,AWS
-syn_event_Central_L-H-L-H_c0083_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 13:35,,,,,,,,,,,,AWS
+syn_event_Central_L-H-L-H_c0083_SM3_BF1_Base,SUCCESS,16.580833333333334,0.0,,251529.0,0.1167,17.51,Nov 28 13:44,Nov 29 06:18,,,,,,,,,,,AWS
 syn_event_Central_L-H-L-H_c0084_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 14:16,,,,,,,,,,,,AWS
 syn_event_Central_L-H-L-H_c0085_SM3_BF1_Base,Running,,0.0,,,,,Nov 28 14:16,,,,,,,,,,,,AWS
 syn_event_Central_L-H-L-H_c0086_SM3_BF1_Base,SUCCESS,14.906944444444443,0.0,,279049.0,0.1273,22.24,Nov 24 22:27,Nov 25 13:21,,,,,,,,,,,AWS
