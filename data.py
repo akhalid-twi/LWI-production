@@ -80,6 +80,12 @@ def merged(name, key, rank):
     df["_sys"] = df["Platform"].map(_system) if "Platform" in df.columns else "-"
     df = df.sort_values("_src", kind="stable").drop_duplicates([key, "_sys"], keep="last")
     df["_rank"] = df["Status"].map(rank).fillna(0) if isinstance(rank, dict) else df["Status"].map(rank)
+    # 3. a storm being RERUN (queued/running in the main copy, which Stampede3 builds after reading every
+    #    site) supersedes an older result for it on another platform: that result was found bad (damaged
+    #    files, cancelled batch), so a stale site copy must not resurrect it as complete or failed
+    rerun = set(df.loc[(df["_src"] == 0) & df["Status"].astype(str).str.upper().isin(
+        ["QUEUED", "RUNNING", "PRE-PROC", "POST-PROC"]), key])
+    df = df[~(df[key].isin(rerun) & (df["_src"] != 0))]
     df = df.sort_values(["_rank", "_src"], kind="stable").drop_duplicates(key, keep="last")
     return df.drop(columns=["_src", "_sys", "_rank"]).sort_values(key).reset_index(drop=True)
 
