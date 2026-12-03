@@ -289,8 +289,8 @@ with st.spinner(f"Loading {scenario_cfg['title']}…"):
 completed_simulations = int((dfc.Status == "SUCCESS").sum())
 running_now = int((dfc.Status == "Running").sum())
 queued_now = int((dfc.Status == "Queued").sum())
+rerun_now = int(dfc.Status.isin(["Failed", "Stopped"]).sum())
 total_simulations = int(scenario_cfg.get("total_simulations", 10_000))
-remaining = max(total_simulations - completed_simulations, 0)
 progress_percent = min(completed_simulations / total_simulations * 100, 100) if total_simulations else 0
 
 # storms per region in the non-TC production (dropped storms excluded)
@@ -319,14 +319,15 @@ elif left.total_seconds() >= 0:
 else:
     timing, timing_color = f"Overdue by {abs(left.days)} days", C["failed"]
 
-ring = ui.ring([(completed_simulations, C["complete"]), (running_now, C["running"]), (queued_now, C["queued"])],
+ring = ui.ring([(completed_simulations, C["complete"]), (running_now, C["running"]), (queued_now, C["queued"]),
+                (rerun_now, C["failed"])],
                total_simulations,
                size=176, width=18, center=f"{progress_percent:.0f}%", sub="complete")
 kpis = "".join([
     ui.kpi("Completed", f"{completed_simulations:,}", f"of {total_simulations:,} storms", C["complete"]),
     ui.kpi("Running", f"{running_now:,}", "on all platforms", C["running"]),
     ui.kpi("Queued", f"{queued_now:,}", "waiting for nodes", C["queued"]),
-    ui.kpi("Remaining", f"{remaining:,}", "not yet complete"),
+    ui.kpi("To rerun", f"{rerun_now:,}", "failed or stopped", C["failed"]),
 ])
 ui.raw(f'<div class="lwi-card"><div class="lwi-hero">{ring}<div class="lwi-kpis">{kpis}</div></div>'
        f'<div class="lwi-chips" style="margin-top:18px">'
