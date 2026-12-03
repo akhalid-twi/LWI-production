@@ -6042,7 +6042,7 @@ syn_event_Northeast_L-H-H_c0161_SM3_BF1_Base,Incomplete Model run,,0.0,,,,,,,,,,
 syn_event_Northeast_L-H-L_c0030_SM3_BF1_Base,Incomplete Model run,,0.0,,,,,,,,,,,,,,,,,AWS2 (akhalid_twi)
 syn_event_Northeast_L-H-L_c0110_SM3_BF1_Base,Failed,,0.0,run too short (< 2 h): storm forcing not applied?,3897.0,0.01155,17.51,Nov 24 13:21,Nov 24 13:32,,,,,,,,,,,AWS2 (akhalid_twi)
 syn_event_Northeast_L-H-L_c0111_SM3_BF1_Base,Failed,,0.0,run too short (< 2 h): storm forcing not applied?,3897.0,0.01155,17.51,Nov 24 13:20,Nov 24 13:31,,,,,,,,,,,AWS2 (akhalid_twi)
-syn_event_Northeast_L-L-H_c0014_SM3_BF1_Base,Running,,0.0,,,,,Dec 01 16:00,,,,,,,,,,,,AWS2 (akhalid_twi)
+syn_event_Northeast_L-L-H_c0014_SM3_BF1_Base,Incomplete Model run,,0.0,,,,,Dec 01 16:00,,,,,,,,,,,,AWS2 (akhalid_twi)
 syn_event_Northeast_L-L-H_c0162_SM3_BF1_Base,SUCCESS,7.474444444444445,0.0,,129424.0,0.1077,17.51,Nov 30 18:25,Dec 01 01:54,,,,,,,,,,,AWS2 (akhalid_twi)
 syn_event_West_H-L-H_c0053_SM3_BF1_Base,SUCCESS,9.866388888888888,2.5,,137258.0,0.1043,22.03,Fri Nov 20 04:08:01 AM CST 2026,Fri Nov 20 02:00:00 PM CST 2026,,,,,,,,,,,Stampede3 (akhalid_twi)
 syn_event_West_L-H-L_c0380_SM3_BF1_Base_stuck,Not started,,0.0,,,,,,,,,,,,,,,,,-
