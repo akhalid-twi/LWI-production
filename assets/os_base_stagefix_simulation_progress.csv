@@ -1,66 +1,567 @@
 Directory,User,Platform,Row,Status,Run (h),Vol Error (%),Max WSE Err (ft),Progress,Done in (h),Note,Updated
-syn_event_Southeast_H-H-L-H_c0004_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.2 h, stopped HEC-RAS reached 24Jan2016 17:30 -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-H-L-H_c0039_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.2 h, stopped HEC-RAS reached 24Jan2016 01:09 -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-H-L-H_c0046_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.2 h, stopped HEC-RAS reached 24Jan2016 02:22 -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-H_c0044_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.2 h, stopped HEC-RAS reached 09Apr2021 05:51 -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0165_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 781.1 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0166_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.6 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0173_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 780.5 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0174_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 780.4 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0188_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.7 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0191_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.6 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0192_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.6 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0194_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.8 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0196_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 780.6 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0197_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 780.6 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0200_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.8 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0205_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 780.5 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0207_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.6 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0212_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.9 h, stopped in pre-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0216_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 781.1 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0217_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 781.1 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0229_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.6 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0232_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.6 h, stopped in pre-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0234_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.6 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0238_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.5 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0246_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.6 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0255_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.5 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0294_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 779.5 h, stopped in pre-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0296_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 783.0 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0299_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 780.9 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0301_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 780.7 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0548_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 768.5 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0553_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 768.6 h, stopped in post-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-L-L-L_c0558_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 768.9 h, stopped in pre-processing -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-H-H_c0016_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.2 h, stopped HEC-RAS reached 18Apr1980 21:59 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-H-H_c0031_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.1 h, stopped HEC-RAS reached 28Apr1979 02:46 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-H-H_c0042_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.3 h, stopped HEC-RAS reached 28Jan1993 16:12 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-H-H_c0048_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.1 h, stopped HEC-RAS reached 27Apr1979 14:58 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-H_c0034_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.1 h, stopped HEC-RAS reached 29Mar2022 14:17 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-H_c0055_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.1 h, stopped HEC-RAS reached 29Mar2022 14:04 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-H_c0077_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.1 h, stopped HEC-RAS reached 30Jan1998 03:22 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-H_c0116_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.1 h, stopped HEC-RAS reached 30Jan1998 06:32 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-H_c0128_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.1 h, stopped HEC-RAS reached 19Apr2020 05:14 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-H_c0149_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.1 h, stopped HEC-RAS reached 18Apr2020 20:15 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-H_c0175_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.1 h, stopped HEC-RAS reached 26Mar1985 04:51 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-H_c0199_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.1 h, stopped HEC-RAS reached 26Mar1985 02:52 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-H_c0204_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.0 h, stopped HEC-RAS reached 15Mar2019 09:53 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-L_c0074_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 745.4 h, stopped HEC-RAS reached 02Jan1985 11:19 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-L-L-H_c0080_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.3 h, stopped HEC-RAS reached 25Dec1983 04:14 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-L-L-H_c0200_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.3 h, stopped HEC-RAS reached 14Apr2010 06:00 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-L-L-H_c0220_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.3 h, stopped HEC-RAS reached 17Feb2002 05:27 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-L-L-H_c0286_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),,STOPPED,,,,,,"idle 707.3 h, stopped HEC-RAS reached 24Dec1983 12:30 -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-H-L-H_c0038_SM3_BF1_Base,muthuns,Stampede3 (muthuns),,STOPPED,,,,,,"idle 730.0 h, stopped HEC-RAS reached 18Jan1985 22:56 -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-H-L-L_c0021_SM3_BF1_Base,muthuns,Stampede3 (muthuns),,STOPPED,,,,,,"idle 730.1 h, stopped HEC-RAS reached 11Oct1996 09:30 -> rerun",2026-12-29 17:24
-syn_event_Southeast_H-H-L-L_c0042_SM3_BF1_Base,muthuns,Stampede3 (muthuns),,STOPPED,,,,,,"idle 730.1 h, stopped HEC-RAS reached 11Oct1996 11:20 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-H_c0151_SM3_BF1_Base,muthuns,Stampede3 (muthuns),,STOPPED,,,,,,"idle 730.1 h, stopped HEC-RAS reached 13Jan2016 02:30 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-H_c0271_SM3_BF1_Base,muthuns,Stampede3 (muthuns),,STOPPED,,,,,,"idle 730.1 h, stopped HEC-RAS reached 13Jan2016 07:56 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-L_c0006_SM3_BF1_Base,muthuns,Stampede3 (muthuns),,STOPPED,,,,,,"idle 749.3 h, stopped HEC-RAS reached 21Jan2004 15:50 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-L_c0021_SM3_BF1_Base,muthuns,Stampede3 (muthuns),,STOPPED,,,,,,"idle 749.3 h, stopped HEC-RAS reached 21Jan2004 00:22 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-L_c0023_SM3_BF1_Base,muthuns,Stampede3 (muthuns),,STOPPED,,,,,,"idle 749.3 h, stopped HEC-RAS reached 12Dec2018 02:19 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-H-L-L_c0080_SM3_BF1_Base,muthuns,Stampede3 (muthuns),,STOPPED,,,,,,"idle 749.3 h, stopped HEC-RAS reached 09Dec2016 09:13 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-L-L-H_c0014_SM3_BF1_Base,muthuns,Stampede3 (muthuns),,STOPPED,,,,,,"idle 730.1 h, stopped HEC-RAS reached 20Nov2009 21:54 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-L-L-H_c0103_SM3_BF1_Base,muthuns,Stampede3 (muthuns),,STOPPED,,,,,,"idle 730.1 h, stopped HEC-RAS reached 18Jun2020 14:12 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-L-L-H_c0141_SM3_BF1_Base,muthuns,Stampede3 (muthuns),,STOPPED,,,,,,"idle 730.1 h, stopped HEC-RAS reached 18Jun2020 10:58 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-L-L-H_c0162_SM3_BF1_Base,muthuns,Stampede3 (muthuns),,STOPPED,,,,,,"idle 730.0 h, stopped HEC-RAS reached 18Jun2020 20:42 -> rerun",2026-12-29 17:24
-syn_event_Southeast_L-L-L-H_c0243_SM3_BF1_Base,muthuns,Stampede3 (muthuns),,STOPPED,,,,,,"idle 730.0 h, stopped HEC-RAS reached 18Jun2020 15:58 -> rerun",2026-12-29 17:24
+SS0172_PP294_SM4_BF1_Base,muthuns,Stampede3 (muthuns),3954,FAILED,,,,,,no-max_wse_vel no-ts no-html ras-not-finished ran<2h,2026-12-29 18:22
+SS0592_PP021_SM2_BF1_Base,muthuns,Stampede3 (muthuns),3978,FAILED,0.0,,,,,no-max_wse_vel no-ts ras-not-finished ran<2h,2026-12-29 18:22
+SS0592_PP105_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3986,FAILED,,,,,,no-max_wse_vel no-ts no-html ras-not-finished ran<2h,2026-12-29 18:22
+SS0061_PP398_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3178,FAILED,0.0,,,,,no-max_wse_vel no-ts no-html ras-not-finished ran<2h,2026-12-29 18:22
+SS0131_PP160_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),288,RUNNING,1.8,,,0.4139660493827161,3.2,at 07Jan2050 20:42,2026-12-29 18:22
+SS0131_PP161_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),289,RUNNING,1.5,,,0.37222222222222223,3.3,at 07Jan2050 16:12,2026-12-29 18:22
+SS0131_PP181_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),290,RUNNING,1.5,,,0.35462962962962963,3.5,at 07Jan2050 14:18,2026-12-29 18:22
+SS0131_PP186_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),291,RUNNING,1.4,,,0.3414351851851852,3.5,at 07Jan2050 12:52,2026-12-29 18:22
+SS0131_PP230_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),296,RUNNING,1.8,,,0.42901234567901236,3.1,at 07Jan2050 22:20,2026-12-29 18:22
+SS0131_PP263_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),297,RUNNING,1.7,,,0.4351851851851852,3.0,at 07Jan2050 23:00,2026-12-29 18:22
+SS0131_PP265_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),298,RUNNING,1.6,,,0.3888888888888889,3.3,at 07Jan2050 18:00,2026-12-29 18:22
+SS0131_PP269_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),299,RUNNING,1.5,,,0.39197530864197533,3.1,at 07Jan2050 18:20,2026-12-29 18:22
+SS0131_PP307_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),304,RUNNING,1.8,,,0.40432098765432095,3.3,at 07Jan2050 19:40,2026-12-29 18:22
+SS0131_PP320_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),305,RUNNING,1.7,,,0.4150462962962963,3.1,at 07Jan2050 20:49,2026-12-29 18:22
+SS0131_PP323_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),306,RUNNING,1.5,,,0.3761574074074074,3.2,at 07Jan2050 16:37,2026-12-29 18:22
+SS0131_PP327_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),307,RUNNING,1.3,,,0.32654320987654323,3.4,at 07Jan2050 11:16,2026-12-29 18:22
+SS0131_PP408_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),312,RUNNING,1.6,,,0.3801697530864197,3.3,at 07Jan2050 17:03,2026-12-29 18:22
+SS0131_PP444_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),313,RUNNING,1.6,,,0.39089506172839505,3.3,at 07Jan2050 18:13,2026-12-29 18:22
+SS0131_PP448_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),314,RUNNING,1.3,,,0.337037037037037,3.3,at 07Jan2050 12:24,2026-12-29 18:22
+SS0131_PP462_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),315,RUNNING,1.5,,,0.35185185185185186,3.4,at 07Jan2050 14:00,2026-12-29 18:22
+SS0131_PP498_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),320,RUNNING,1.5,,,0.37800925925925927,3.2,at 07Jan2050 16:49,2026-12-29 18:22
+SS0131_PP499_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),321,RUNNING,1.4,,,0.35601851851851857,3.3,at 07Jan2050 14:27,2026-12-29 18:22
+SS0146_PP090_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),440,RUNNING,1.7,,,0.3099537037037037,4.4,at 07Jan2050 20:38,2026-12-29 18:22
+SS0146_PP108_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),441,RUNNING,1.6,,,0.30711805555555555,4.4,at 07Jan2050 20:13,2026-12-29 18:22
+SS0146_PP109_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),442,RUNNING,1.5,,,0.2778935185185185,4.6,at 07Jan2050 16:01,2026-12-29 18:22
+SS0146_PP140_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),443,RUNNING,1.4,,,0.2769097222222222,4.5,at 07Jan2050 15:52,2026-12-29 18:22
+SS0372_PP020_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),368,RUNNING,1.4,,,0.2232407407407407,5.8,at 07Jan2050 16:11,2026-12-29 18:22
+SS0372_PP021_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),369,RUNNING,1.7,,,0.23949074074074075,6.2,at 07Jan2050 19:06,2026-12-29 18:22
+SS0372_PP026_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),370,RUNNING,1.4,,,0.20347222222222222,6.1,at 07Jan2050 12:37,2026-12-29 18:22
+SS0372_PP031_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),371,RUNNING,1.5,,,0.21578703703703705,6.0,at 07Jan2050 14:50,2026-12-29 18:22
+SS0372_PP050_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),376,RUNNING,1.8,,,0.2629166666666667,5.7,at 07Jan2050 23:19,2026-12-29 18:22
+SS0372_PP053_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),377,RUNNING,1.7,,,0.27546296296296297,5.3,at 08Jan2050 01:35,2026-12-29 18:22
+SS0372_PP066_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),378,RUNNING,1.6,,,0.22912037037037036,6.1,at 07Jan2050 17:14,2026-12-29 18:22
+SS0372_PP068_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),379,RUNNING,1.5,,,0.22768518518518518,5.8,at 07Jan2050 16:59,2026-12-29 18:22
+SS0372_PP132_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),384,RUNNING,1.8,,,0.2512962962962963,6.2,at 07Jan2050 21:14,2026-12-29 18:22
+SS0372_PP152_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),385,RUNNING,1.6,,,0.24782407407407409,5.6,at 07Jan2050 20:36,2026-12-29 18:22
+SS0372_PP162_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),386,RUNNING,1.6,,,0.2515277777777778,5.6,at 07Jan2050 21:16,2026-12-29 18:22
+SS0372_PP163_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),387,RUNNING,1.5,,,0.21666666666666667,6.1,at 07Jan2050 15:00,2026-12-29 18:22
+SS0372_PP195_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),392,RUNNING,1.5,,,0.23097222222222225,5.8,at 07Jan2050 17:34,2026-12-29 18:22
+SS0372_PP206_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),393,RUNNING,1.6,,,0.23240740740740742,6.2,at 07Jan2050 17:50,2026-12-29 18:22
+SS0372_PP209_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),394,RUNNING,1.5,,,0.23699074074074072,5.6,at 07Jan2050 18:39,2026-12-29 18:22
+SS0372_PP221_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),395,RUNNING,1.3,,,0.2026851851851852,6.0,at 07Jan2050 12:29,2026-12-29 18:22
+SS0372_PP320_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),400,RUNNING,1.8,,,0.22800925925925924,6.7,at 07Jan2050 17:02,2026-12-29 18:22
+SS0372_PP322_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),401,RUNNING,1.4,,,0.21444444444444447,5.9,at 07Jan2050 14:36,2026-12-29 18:22
+SS0372_PP324_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),402,RUNNING,1.5,,,0.21578703703703705,6.1,at 07Jan2050 14:50,2026-12-29 18:22
+SS0372_PP325_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),403,RUNNING,1.3,,,0.20185185185185187,5.9,at 07Jan2050 12:20,2026-12-29 18:22
+SS0372_PP395_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),408,RUNNING,1.8,,,0.24925925925925926,6.0,at 07Jan2050 20:52,2026-12-29 18:22
+SS0372_PP437_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),409,RUNNING,1.4,,,0.22050925925925927,5.8,at 07Jan2050 15:41,2026-12-29 18:22
+SS0372_PP438_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),410,RUNNING,1.5,,,0.22921296296296295,5.8,at 07Jan2050 17:15,2026-12-29 18:22
+SS0372_PP444_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),411,RUNNING,1.3,,,0.19194444444444442,6.2,at 07Jan2050 10:33,2026-12-29 18:22
+SS0502_PP021_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),416,RUNNING,1.7,,,0.20594135802469135,7.3,at 07Jan2050 20:29,2026-12-29 18:22
+SS0502_PP030_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),417,RUNNING,1.6,,,0.21168981481481483,6.8,at 07Jan2050 21:43,2026-12-29 18:22
+SS0502_PP031_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),418,RUNNING,1.5,,,0.18595679012345678,7.5,at 07Jan2050 16:10,2026-12-29 18:22
+SS0502_PP082_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),419,RUNNING,1.5,,,0.194945987654321,6.8,at 07Jan2050 18:06,2026-12-29 18:22
+SS0502_PP167_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),424,RUNNING,1.4,,,0.18036265432098766,7.2,at 07Jan2050 14:57,2026-12-29 18:22
+SS0502_PP199_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),425,RUNNING,1.5,,,0.17631172839506173,7.6,at 07Jan2050 14:05,2026-12-29 18:22
+SS0502_PP212_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),426,RUNNING,1.4,,,0.18097993827160494,7.1,at 07Jan2050 15:05,2026-12-29 18:22
+SS0502_PP278_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),427,RUNNING,1.3,,,0.17233796296296297,7.2,at 07Jan2050 13:13,2026-12-29 18:22
+SS0502_PP433_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),432,RUNNING,1.6,,,0.19347993827160492,7.4,at 07Jan2050 17:47,2026-12-29 18:22
+SS0502_PP447_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),433,RUNNING,1.5,,,0.19205246913580248,7.1,at 07Jan2050 17:29,2026-12-29 18:22
+SS0502_PP454_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),434,RUNNING,1.3,,,0.16925154320987654,7.2,at 07Jan2050 12:33,2026-12-29 18:22
+SS0502_PP490_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),435,RUNNING,1.4,,,0.16535493827160494,7.6,at 07Jan2050 11:43,2026-12-29 18:22
+SS0529_PP050_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),322,RUNNING,1.5,,,0.2771412037037037,4.6,at 07Jan2050 15:54,2026-12-29 18:22
+SS0529_PP054_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),323,RUNNING,1.4,,,0.26875000000000004,4.6,at 07Jan2050 14:42,2026-12-29 18:22
+SS0529_PP133_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),328,RUNNING,1.8,,,0.3451388888888889,4.1,at 08Jan2050 01:42,2026-12-29 18:22
+SS0529_PP151_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),329,RUNNING,1.7,,,0.3394097222222222,4.2,at 08Jan2050 00:52,2026-12-29 18:22
+SS0529_PP180_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),330,RUNNING,1.6,,,0.29855324074074074,4.6,at 07Jan2050 18:59,2026-12-29 18:22
+SS0529_PP214_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),331,RUNNING,1.6,,,0.3053240740740741,4.3,at 07Jan2050 19:58,2026-12-29 18:22
+SS0529_PP313_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),336,RUNNING,1.8,,,0.2675925925925926,5.6,at 07Jan2050 14:32,2026-12-29 18:22
+SS0529_PP324_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),337,RUNNING,1.5,,,0.28275462962962966,4.5,at 07Jan2050 16:43,2026-12-29 18:22
+SS0529_PP361_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),338,RUNNING,1.3,,,0.21475694444444446,5.6,at 07Jan2050 06:55,2026-12-29 18:22
+SS0529_PP368_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),339,RUNNING,1.3,,,0.24762731481481481,4.8,at 07Jan2050 11:39,2026-12-29 18:22
+SS0529_PP442_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),344,RUNNING,1.8,,,0.3412615740740741,4.2,at 08Jan2050 01:08,2026-12-29 18:22
+SS0529_PP444_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),345,RUNNING,1.8,,,0.34021990740740743,4.1,at 08Jan2050 00:59,2026-12-29 18:22
+SS0529_PP448_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),346,RUNNING,1.6,,,0.2927662037037037,4.5,at 07Jan2050 18:09,2026-12-29 18:22
+SS0529_PP457_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),347,RUNNING,1.5,,,0.2884837962962963,4.5,at 07Jan2050 17:32,2026-12-29 18:22
+SS0643_PP052_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),352,RUNNING,1.7,,,0.20535714285714285,7.4,at 07Jan2050 19:07,2026-12-29 18:22
+SS0643_PP082_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),353,RUNNING,1.5,,,0.20015873015873015,6.7,at 07Jan2050 18:02,2026-12-29 18:22
+SS0643_PP111_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),354,RUNNING,1.5,,,0.2001190476190476,6.8,at 07Jan2050 18:01,2026-12-29 18:22
+SS0643_PP119_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),355,RUNNING,1.4,,,0.1946031746031746,6.7,at 07Jan2050 16:52,2026-12-29 18:22
+SS0643_PP179_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),360,RUNNING,1.6,,,0.2090079365079365,6.9,at 07Jan2050 19:53,2026-12-29 18:22
+SS0643_PP232_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),361,RUNNING,1.5,,,0.18746031746031747,7.3,at 07Jan2050 15:22,2026-12-29 18:22
+SS0643_PP249_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),362,RUNNING,1.6,,,0.2088888888888889,6.7,at 07Jan2050 19:52,2026-12-29 18:22
+SS0643_PP294_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),363,RUNNING,1.4,,,0.1876984126984127,6.9,at 07Jan2050 15:25,2026-12-29 18:22
+SS0022_PP082_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3961,RUNNING,0.26666666666666666,,,0.036250000000000004,7.6,at 06Jan2050 06:31,2026-12-29 18:22
+SS0022_PP119_SM4_BF1_Base,muthuns,Stampede3 (muthuns),3962,RUNNING,0.0,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0022_PP127_SM5_BF1_Base,muthuns,Stampede3 (muthuns),3963,PRE-PROC,,,,,,override run-controller metadata (HEC-RAS not started),2026-12-29 18:22
+SS0022_PP282_SM3_BF1_Base,muthuns,Stampede3 (muthuns),3968,RUNNING,0.35,,,0.030879629629629632,7.6,at 06Jan2050 05:33,2026-12-29 18:22
+SS0022_PP327_SM3_BF1_Base,muthuns,Stampede3 (muthuns),3969,RUNNING,0.23333333333333334,,,0.03166666666666667,7.6,at 06Jan2050 05:42,2026-12-29 18:22
+SS0022_PP343_SM4_BF1_Base,muthuns,Stampede3 (muthuns),3970,PRE-PROC,,,,,,Delete results group in HDF (HEC-RAS not started),2026-12-29 18:22
+SS0022_PP354_SM4_BF1_Base,muthuns,Stampede3 (muthuns),3971,RUNNING,,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0022_PP414_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3976,RUNNING,0.08333333333333333,,,0.00587962962962963,7.8,at 06Jan2050 01:03,2026-12-29 18:22
+SS0022_PP443_SM5_BF1_Base,muthuns,Stampede3 (muthuns),3977,PRE-PROC,,,,,,override run-controller metadata (HEC-RAS not started),2026-12-29 18:22
+SS0172_PP021_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3944,RUNNING,0.4166666666666667,,,0.04398148148148148,7.5,at 06Jan2050 07:55,2026-12-29 18:22
+SS0172_PP043_SM3_BF1_Base,muthuns,Stampede3 (muthuns),3945,RUNNING,0.3333333333333333,,,0.040324074074074075,7.6,at 06Jan2050 07:15,2026-12-29 18:22
+SS0172_PP052_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3946,RUNNING,0.08333333333333333,,,0.00949074074074074,7.8,at 06Jan2050 01:42,2026-12-29 18:22
+SS0172_PP114_SM2_BF1_Base,muthuns,Stampede3 (muthuns),3947,PRE-PROC,,,,,,Delete results group in HDF (HEC-RAS not started),2026-12-29 18:22
+SS0172_PP250_SM3_BF1_Base,muthuns,Stampede3 (muthuns),3952,RUNNING,0.4666666666666667,,,0.05949074074074075,8.0,at 06Jan2050 10:42,2026-12-29 18:22
+SS0172_PP253_SM5_BF1_Base,muthuns,Stampede3 (muthuns),3953,RUNNING,0.31666666666666665,,,0.05,7.5,at 06Jan2050 09:00,2026-12-29 18:22
+SS0172_PP326_SM2_BF1_Base,muthuns,Stampede3 (muthuns),3955,RUNNING,0.15,,,0.0125,7.8,at 06Jan2050 02:15,2026-12-29 18:22
+SS0172_PP345_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3956,RUNNING,0.03333333333333333,,,0.0014814814814814814,7.8,at 06Jan2050 00:16,2026-12-29 18:22
+SS0172_PP490_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3960,RUNNING,0.38333333333333336,,,0.03314814814814815,7.6,at 06Jan2050 05:58,2026-12-29 18:22
+SS0225_PP092_SM5_BF1_Base,muthuns,Stampede3 (muthuns),4024,POST-PROC,,,,1.0,0.75,"HEC-RAS done; extracting, QA/QC",2026-12-29 18:22
+SS0225_PP105_SM1_BF1_Base,muthuns,Stampede3 (muthuns),4025,RUNNING,0.06666666666666667,,,0.005253623188405797,6.2,at 06Jan2050 00:43,2026-12-29 18:22
+SS0225_PP111_SM2_BF1_Base,muthuns,Stampede3 (muthuns),4026,RUNNING,,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0225_PP255_SM2_BF1_Base,muthuns,Stampede3 (muthuns),4032,RUNNING,0.1,,,0.010628019323671497,6.1,at 06Jan2050 01:28,2026-12-29 18:22
+SS0225_PP291_SM1_BF1_Base,muthuns,Stampede3 (muthuns),4033,RUNNING,0.016666666666666666,,,0.000785024154589372,6.2,at 06Jan2050 00:06,2026-12-29 18:22
+SS0225_PP292_SM5_BF1_Base,muthuns,Stampede3 (muthuns),4034,PRE-PROC,,,,,,Run RAS-Configure (HEC-RAS not started),2026-12-29 18:22
+SS0225_PP443_SM1_BF1_Base,muthuns,Stampede3 (muthuns),4040,RUNNING,0.11666666666666667,,,0.012258454106280193,6.1,at 06Jan2050 01:41,2026-12-29 18:22
+SS0225_PP471_SM4_BF1_Base,muthuns,Stampede3 (muthuns),4041,RUNNING,,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0225_PP488_SM4_BF1_Base,muthuns,Stampede3 (muthuns),4042,PRE-PROC,,,,,,Run RAS-Configure (HEC-RAS not started),2026-12-29 18:22
+SS0234_PP015_SM3_BF1_Base,muthuns,Stampede3 (muthuns),0,QUEUED,,,,,,waiting in the queue (requeued),2026-12-29 18:22
+SS0270_PP134_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3904,RUNNING,0.7,,,0.09538530465949821,7.4,at 06Jan2050 17:44,2026-12-29 18:22
+SS0270_PP155_SM3_BF1_Base,muthuns,Stampede3 (muthuns),3905,RUNNING,0.6666666666666666,,,0.09762544802867384,6.9,at 06Jan2050 18:09,2026-12-29 18:22
+SS0270_PP161_SM4_BF1_Base,muthuns,Stampede3 (muthuns),3906,RUNNING,0.45,,,0.0635752688172043,7.3,at 06Jan2050 11:49,2026-12-29 18:22
+SS0270_PP188_SM4_BF1_Base,muthuns,Stampede3 (muthuns),3907,RUNNING,0.43333333333333335,,,0.06563620071684588,6.9,at 06Jan2050 12:12,2026-12-29 18:22
+SS0270_PP296_SM5_BF1_Base,muthuns,Stampede3 (muthuns),3912,RUNNING,0.5666666666666667,,,0.08422939068100357,6.8,at 06Jan2050 15:40,2026-12-29 18:22
+SS0270_PP298_SM3_BF1_Base,muthuns,Stampede3 (muthuns),3913,RUNNING,0.6333333333333333,,,0.06886200716845878,9.3,at 06Jan2050 12:48,2026-12-29 18:22
+SS0270_PP303_SM2_BF1_Base,muthuns,Stampede3 (muthuns),3914,RUNNING,0.55,,,0.08445340501792115,6.8,at 06Jan2050 15:42,2026-12-29 18:22
+SS0270_PP314_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3915,RUNNING,0.48333333333333334,,,0.07231182795698925,7.0,at 06Jan2050 13:27,2026-12-29 18:22
+SS0270_PP495_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3920,RUNNING,0.6333333333333333,,,0.08198924731182795,7.9,at 06Jan2050 15:15,2026-12-29 18:22
+SS0270_PP496_SM5_BF1_Base,muthuns,Stampede3 (muthuns),3921,RUNNING,0.5333333333333333,,,0.08293010752688172,6.7,at 06Jan2050 15:25,2026-12-29 18:22
+SS0559_PP068_SM4_BF1_Base,muthuns,Stampede3 (muthuns),4048,RUNNING,0.0,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0559_PP082_SM3_BF1_Base,muthuns,Stampede3 (muthuns),4049,RUNNING,0.08333333333333333,,,0.008406432748538011,5.2,at 06Jan2050 00:57,2026-12-29 18:22
+SS0559_PP086_SM5_BF1_Base,muthuns,Stampede3 (muthuns),4050,RUNNING,,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0559_PP175_SM3_BF1_Base,muthuns,Stampede3 (muthuns),4056,RUNNING,0.08333333333333333,,,0.010599415204678362,5.2,at 06Jan2050 01:12,2026-12-29 18:22
+SS0559_PP192_SM3_BF1_Base,muthuns,Stampede3 (muthuns),4057,RUNNING,0.0,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0559_PP206_SM1_BF1_Base,muthuns,Stampede3 (muthuns),4058,PRE-PROC,,,,,,Run RAS-Configure (HEC-RAS not started),2026-12-29 18:22
+SS0560_PP057_SM5_BF1_Base,muthuns,Stampede3 (muthuns),4008,PRE-PROC,,,,,,Delete results group in HDF (HEC-RAS not started),2026-12-29 18:22
+SS0560_PP082_SM1_BF1_Base,muthuns,Stampede3 (muthuns),4009,RUNNING,0.0,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0560_PP162_SM2_BF1_Base,muthuns,Stampede3 (muthuns),4010,PRE-PROC,,,,,,Checking prepared forcing files (HEC-RAS not started),2026-12-29 18:22
+SS0560_PP167_SM1_BF1_Base,muthuns,Stampede3 (muthuns),4011,PRE-PROC,,,,,,Run RAS-Configure (HEC-RAS not started),2026-12-29 18:22
+SS0560_PP222_SM1_BF1_Base,muthuns,Stampede3 (muthuns),4016,RUNNING,0.06666666666666667,,,0.0035714285714285713,9.0,at 06Jan2050 00:45,2026-12-29 18:22
+SS0560_PP284_SM1_BF1_Base,muthuns,Stampede3 (muthuns),4017,PRE-PROC,,,,,,Delete results group in HDF (HEC-RAS not started),2026-12-29 18:22
+SS0560_PP309_SM1_BF1_Base,muthuns,Stampede3 (muthuns),4018,RUNNING,,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0560_PP343_SM2_BF1_Base,muthuns,Stampede3 (muthuns),4019,PRE-PROC,,,,,,Applying CRS & Sorting Forcing Files (HEC-RAS not started),2026-12-29 18:22
+SS0592_PP022_SM2_BF1_Base,muthuns,Stampede3 (muthuns),3979,PRE-PROC,,,,,,override run-controller metadata (HEC-RAS not started),2026-12-29 18:22
+SS0592_PP031_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3980,PRE-PROC,,,,,,Run RAS-Configure (HEC-RAS not started),2026-12-29 18:22
+SS0592_PP080_SM3_BF1_Base,muthuns,Stampede3 (muthuns),3984,RUNNING,0.21666666666666667,,,0.028985507246376812,6.0,at 06Jan2050 04:00,2026-12-29 18:22
+SS0592_PP085_SM3_BF1_Base,muthuns,Stampede3 (muthuns),3985,RUNNING,0.16666666666666666,,,0.02934782608695652,6.0,at 06Jan2050 04:03,2026-12-29 18:22
+SS0592_PP116_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3987,RUNNING,0.06666666666666667,,,0.010748792270531401,6.1,at 06Jan2050 01:29,2026-12-29 18:22
+SS0592_PP152_SM5_BF1_Base,muthuns,Stampede3 (muthuns),3988,RUNNING,,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0592_PP217_SM3_BF1_Base,muthuns,Stampede3 (muthuns),3992,RUNNING,0.25,,,0.028985507246376812,6.0,at 06Jan2050 04:00,2026-12-29 18:22
+SS0592_PP240_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3993,RUNNING,0.16666666666666666,,,0.029528985507246377,6.0,at 06Jan2050 04:04,2026-12-29 18:22
+SS0592_PP274_SM3_BF1_Base,muthuns,Stampede3 (muthuns),3994,RUNNING,0.08333333333333333,,,0.008997584541062802,6.1,at 06Jan2050 01:14,2026-12-29 18:22
+SS0592_PP304_SM2_BF1_Base,muthuns,Stampede3 (muthuns),3995,RUNNING,0.016666666666666666,,,0.0010265700483091788,6.2,at 06Jan2050 00:08,2026-12-29 18:22
+SS0592_PP411_SM2_BF1_Base,muthuns,Stampede3 (muthuns),4000,RUNNING,0.1,,,0.009601449275362318,6.1,at 06Jan2050 01:19,2026-12-29 18:22
+SS0592_PP434_SM4_BF1_Base,muthuns,Stampede3 (muthuns),4001,RUNNING,,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0592_PP437_SM2_BF1_Base,muthuns,Stampede3 (muthuns),4002,RUNNING,0.0,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0592_PP447_SM2_BF1_Base,muthuns,Stampede3 (muthuns),4003,PRE-PROC,,,,,,override run-controller metadata (HEC-RAS not started),2026-12-29 18:22
+SS0630_PP021_SM2_BF1_Base,muthuns,Stampede3 (muthuns),3922,RUNNING,0.55,,,0.1086226851851852,5.3,at 06Jan2050 15:38,2026-12-29 18:22
+SS0630_PP031_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3923,RUNNING,0.4666666666666667,,,0.09027777777777778,5.5,at 06Jan2050 13:00,2026-12-29 18:22
+SS0630_PP221_SM4_BF1_Base,muthuns,Stampede3 (muthuns),3928,RUNNING,0.6,,,0.11724537037037036,5.3,at 06Jan2050 16:53,2026-12-29 18:22
+SS0630_PP232_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3929,RUNNING,0.6666666666666666,,,0.11840277777777779,5.8,at 06Jan2050 17:03,2026-12-29 18:22
+SS0630_PP251_SM5_BF1_Base,muthuns,Stampede3 (muthuns),3930,RUNNING,0.5333333333333333,,,0.10486111111111111,5.3,at 06Jan2050 15:06,2026-12-29 18:22
+SS0630_PP284_SM3_BF1_Base,muthuns,Stampede3 (muthuns),3931,RUNNING,0.5,,,0.09878472222222222,5.4,at 06Jan2050 14:13,2026-12-29 18:22
+SS0630_PP343_SM4_BF1_Base,muthuns,Stampede3 (muthuns),3936,RUNNING,0.5833333333333334,,,0.11209490740740741,5.4,at 06Jan2050 16:08,2026-12-29 18:22
+SS0630_PP409_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3937,RUNNING,0.6666666666666666,,,0.08275462962962962,8.1,at 06Jan2050 11:55,2026-12-29 18:22
+SS0630_PP438_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3938,RUNNING,0.5833333333333334,,,0.11116898148148148,5.4,at 06Jan2050 16:00,2026-12-29 18:22
+SS0630_PP447_SM1_BF1_Base,muthuns,Stampede3 (muthuns),3939,RUNNING,0.5,,,0.09722222222222222,5.4,at 06Jan2050 14:00,2026-12-29 18:22
+SS0061_PP012_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3106,RUNNING,0.7833333333333333,,,0.11451149425287356,6.8,at 06Jan2050 19:55,2026-12-29 18:22
+SS0061_PP015_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3107,RUNNING,0.7666666666666667,,,0.1278735632183908,5.9,at 06Jan2050 22:15,2026-12-29 18:22
+SS0061_PP026_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3108,RUNNING,0.6666666666666666,,,0.10871647509578544,6.2,at 06Jan2050 18:55,2026-12-29 18:22
+SS0061_PP031_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3109,RUNNING,0.5833333333333334,,,0.09051724137931035,6.6,at 06Jan2050 15:45,2026-12-29 18:22
+SS0061_PP049_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3114,RUNNING,0.7333333333333333,,,0.09659961685823755,7.6,at 06Jan2050 16:48,2026-12-29 18:22
+SS0061_PP051_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3115,RUNNING,0.65,,,0.1046455938697318,6.3,at 06Jan2050 18:12,2026-12-29 18:22
+SS0061_PP054_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3116,RUNNING,0.5666666666666667,,,0.08759578544061303,6.7,at 06Jan2050 15:14,2026-12-29 18:22
+SS0061_PP066_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3117,RUNNING,0.5,,,0.08007662835249042,6.5,at 06Jan2050 13:56,2026-12-29 18:22
+SS0061_PP108_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3122,RUNNING,0.06666666666666667,,,0.004932950191570881,7.6,at 06Jan2050 00:51,2026-12-29 18:22
+SS0061_PP109_SM2_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3123,PRE-PROC,,,,,,override run-controller metadata (HEC-RAS not started),2026-12-29 18:22
+SS0061_PP110_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3124,PRE-PROC,,,,,,Run RAS-Configure (HEC-RAS not started),2026-12-29 18:22
+SS0061_PP154_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3130,RUNNING,0.05,,,0.0031130268199233715,7.6,at 06Jan2050 00:32,2026-12-29 18:22
+SS0061_PP159_SM2_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3131,RUNNING,,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0061_PP192_SM2_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3138,RUNNING,0.03333333333333333,,,0.0011494252873563218,7.6,at 06Jan2050 00:12,2026-12-29 18:22
+SS0061_PP194_SM2_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3139,RUNNING,0.0,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0061_PP201_SM2_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3140,PRE-PROC,,,,,,Run RAS-Configure (HEC-RAS not started),2026-12-29 18:22
+SS0061_PP219_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3146,RUNNING,0.0,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0061_PP220_SM2_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3147,PRE-PROC,,,,,,Applying CRS & Sorting Forcing Files (HEC-RAS not started),2026-12-29 18:22
+SS0061_PP263_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3154,PRE-PROC,,,,,,Run RAS-Configure (HEC-RAS not started),2026-12-29 18:22
+SS0061_PP317_SM4_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3162,RUNNING,,,,0.0,,"HEC-RAS starting (geometry, initial conditions)",2026-12-29 18:22
+SS0061_PP345_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3170,PRE-PROC,,,,,,Run RAS-Configure (HEC-RAS not started),2026-12-29 18:22
+SS0061_PP441_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3186,PRE-PROC,,,,,,Run RAS-Configure (HEC-RAS not started),2026-12-29 18:22
+SS0061_PP445_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3187,PRE-PROC,,,,,,Applying CRS & Sorting Forcing Files (HEC-RAS not started),2026-12-29 18:22
+SS0234_PP015_SM3_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),0,QUEUED,,,,,,waiting in the queue (requeued),2026-12-29 18:22
+SS0263_PP012_SM4_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3034,RUNNING,0.8833333333333333,,,0.12893518518518518,6.7,at 06Jan2050 23:12,2026-12-29 18:22
+SS0263_PP014_SM4_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3035,RUNNING,0.8,,,0.1238888888888889,6.4,at 06Jan2050 22:18,2026-12-29 18:22
+SS0263_PP015_SM4_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3036,RUNNING,0.7166666666666667,,,0.10259259259259258,7.0,at 06Jan2050 18:28,2026-12-29 18:22
+SS0263_PP019_SM3_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3037,RUNNING,0.7166666666666667,,,0.11351851851851852,6.4,at 06Jan2050 20:26,2026-12-29 18:22
+SS0263_PP053_SM3_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3042,RUNNING,1.0,,,0.1448148148148148,6.9,at 07Jan2050 02:04,2026-12-29 18:22
+SS0263_PP054_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3043,RUNNING,0.95,,,0.15351851851851853,6.0,at 07Jan2050 03:38,2026-12-29 18:22
+SS0263_PP078_SM3_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3044,RUNNING,0.8666666666666667,,,0.11277777777777778,7.6,at 06Jan2050 20:18,2026-12-29 18:22
+SS0263_PP080_SM4_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3045,RUNNING,0.5833333333333334,,,0.09032407407407407,6.7,at 06Jan2050 16:15,2026-12-29 18:22
+SS0263_PP106_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3050,RUNNING,0.9666666666666667,,,0.14157407407407407,6.6,at 07Jan2050 01:29,2026-12-29 18:22
+SS0263_PP108_SM5_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3051,RUNNING,0.8666666666666667,,,0.11314814814814815,7.6,at 06Jan2050 20:22,2026-12-29 18:22
+SS0263_PP110_SM2_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3052,RUNNING,0.85,,,0.1312037037037037,6.3,at 06Jan2050 23:37,2026-12-29 18:22
+SS0263_PP112_SM5_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3053,RUNNING,0.7,,,0.10856481481481482,6.5,at 06Jan2050 19:32,2026-12-29 18:22
+SS0263_PP157_SM3_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3058,RUNNING,0.9833333333333333,,,0.14009259259259257,6.8,at 07Jan2050 01:13,2026-12-29 18:22
+SS0263_PP169_SM5_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3059,RUNNING,0.8,,,0.12379629629629631,6.4,at 06Jan2050 22:17,2026-12-29 18:22
+SS0263_PP170_SM5_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3060,RUNNING,0.7,,,0.0975462962962963,7.3,at 06Jan2050 17:33,2026-12-29 18:22
+SS0263_PP174_SM5_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3061,RUNNING,0.6,,,0.09273148148148148,6.6,at 06Jan2050 16:41,2026-12-29 18:22
+SS0263_PP229_SM3_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3066,RUNNING,0.8833333333333333,,,0.12962962962962962,6.6,at 06Jan2050 23:20,2026-12-29 18:22
+SS0263_PP232_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3067,RUNNING,0.8,,,0.1223611111111111,6.5,at 06Jan2050 22:01,2026-12-29 18:22
+SS0263_PP233_SM2_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3068,RUNNING,0.7166666666666667,,,0.09787037037037037,7.3,at 06Jan2050 17:37,2026-12-29 18:22
+SS0263_PP235_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3069,RUNNING,0.6166666666666667,,,0.09444444444444444,6.7,at 06Jan2050 17:00,2026-12-29 18:22
+SS0263_PP255_SM2_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3074,RUNNING,0.85,,,0.10125,8.3,at 06Jan2050 18:13,2026-12-29 18:22
+SS0263_PP261_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3075,RUNNING,0.7666666666666667,,,0.11976851851851852,6.3,at 06Jan2050 21:33,2026-12-29 18:22
+SS0263_PP270_SM4_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3076,RUNNING,0.5166666666666667,,,0.07939814814814815,6.7,at 06Jan2050 14:17,2026-12-29 18:22
+SS0263_PP280_SM4_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3077,RUNNING,0.4666666666666667,,,0.07231481481481482,6.7,at 06Jan2050 13:01,2026-12-29 18:22
+SS0263_PP309_SM3_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3082,RUNNING,0.8833333333333333,,,0.11291666666666667,7.7,at 06Jan2050 20:19,2026-12-29 18:22
+SS0263_PP334_SM3_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3083,RUNNING,0.8333333333333334,,,0.13069444444444445,6.3,at 06Jan2050 23:31,2026-12-29 18:22
+SS0263_PP338_SM2_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3084,RUNNING,0.7666666666666667,,,0.11939814814814816,6.4,at 06Jan2050 21:29,2026-12-29 18:22
+SS0263_PP343_SM3_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3085,RUNNING,0.65,,,0.10157407407407408,6.6,at 06Jan2050 18:17,2026-12-29 18:22
+SS0263_PP377_SM3_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3090,RUNNING,0.8166666666666667,,,0.11666666666666667,6.9,at 06Jan2050 21:00,2026-12-29 18:22
+SS0263_PP380_SM5_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3091,RUNNING,0.7166666666666667,,,0.10925925925925926,6.6,at 06Jan2050 19:40,2026-12-29 18:22
+SS0263_PP381_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3092,RUNNING,0.7166666666666667,,,0.09986111111111112,7.2,at 06Jan2050 17:58,2026-12-29 18:22
+SS0263_PP394_SM2_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3093,RUNNING,0.6166666666666667,,,0.09430555555555556,6.7,at 06Jan2050 16:58,2026-12-29 18:22
+SS0263_PP438_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3098,RUNNING,0.8333333333333334,,,0.10884259259259259,7.5,at 06Jan2050 19:35,2026-12-29 18:22
+SS0263_PP444_SM1_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3099,RUNNING,0.8,,,0.12212962962962963,6.5,at 06Jan2050 21:59,2026-12-29 18:22
+SS0263_PP468_SM4_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3100,RUNNING,0.5333333333333333,,,0.08199074074074074,6.8,at 06Jan2050 14:45,2026-12-29 18:22
+SS0263_PP473_SM2_BF1_Base,pranavesh_panakkal,Stampede3 (pranavesh_panakkal),3101,RUNNING,0.6166666666666667,,,0.08157407407407408,7.6,at 06Jan2050 14:41,2026-12-29 18:22
+SS0234_PP015_SM3_BF1_Base,partidal,Stampede3 (partidal),0,QUEUED,,,,,,waiting in the queue (requeued),2026-12-29 18:22
+SS0298_PP031_SM3_BF1_Base,partidal,Stampede3 (partidal),2204,RUNNING,1.5,,,0.27320601851851856,4.9,at 07Jan2050 15:20,2026-12-29 18:22
+SS0298_PP032_SM4_BF1_Base,partidal,Stampede3 (partidal),2205,RUNNING,1.4,,,0.2686342592592592,4.4,at 07Jan2050 14:41,2026-12-29 18:22
+SS0298_PP034_SM1_BF1_Base,partidal,Stampede3 (partidal),2206,RUNNING,1.4,,,0.2634259259259259,4.6,at 07Jan2050 13:56,2026-12-29 18:22
+SS0298_PP037_SM3_BF1_Base,partidal,Stampede3 (partidal),2207,RUNNING,1.3,,,0.24675925925925923,4.7,at 07Jan2050 11:32,2026-12-29 18:22
+SS0298_PP056_SM4_BF1_Base,partidal,Stampede3 (partidal),2212,RUNNING,1.3,,,0.2640625,4.5,at 07Jan2050 14:01,2026-12-29 18:22
+SS0298_PP057_SM1_BF1_Base,partidal,Stampede3 (partidal),2213,RUNNING,1.4,,,0.2230902777777778,5.7,at 07Jan2050 08:07,2026-12-29 18:22
+SS0298_PP062_SM3_BF1_Base,partidal,Stampede3 (partidal),2214,RUNNING,1.3,,,0.257349537037037,4.6,at 07Jan2050 13:03,2026-12-29 18:22
+SS0298_PP063_SM4_BF1_Base,partidal,Stampede3 (partidal),2215,RUNNING,1.2,,,0.23107638888888887,4.7,at 07Jan2050 09:16,2026-12-29 18:22
+SS0298_PP081_SM5_BF1_Base,partidal,Stampede3 (partidal),2220,RUNNING,1.3,,,0.2420138888888889,4.8,at 07Jan2050 10:51,2026-12-29 18:22
+SS0298_PP083_SM4_BF1_Base,partidal,Stampede3 (partidal),2221,RUNNING,1.3,,,0.23906249999999998,4.8,at 07Jan2050 10:25,2026-12-29 18:22
+SS0298_PP091_SM5_BF1_Base,partidal,Stampede3 (partidal),2222,RUNNING,1.2,,,0.24114583333333334,4.7,at 07Jan2050 10:43,2026-12-29 18:22
+SS0298_PP096_SM2_BF1_Base,partidal,Stampede3 (partidal),2223,RUNNING,1.3,,,0.24033564814814815,4.7,at 07Jan2050 10:36,2026-12-29 18:22
+SS0298_PP114_SM3_BF1_Base,partidal,Stampede3 (partidal),2228,RUNNING,1.4,,,0.2512731481481481,4.9,at 07Jan2050 12:11,2026-12-29 18:22
+SS0298_PP124_SM4_BF1_Base,partidal,Stampede3 (partidal),2229,RUNNING,1.2,,,0.23593750000000002,4.7,at 07Jan2050 09:58,2026-12-29 18:22
+SS0298_PP131_SM4_BF1_Base,partidal,Stampede3 (partidal),2230,RUNNING,1.1,,,0.21805555555555556,4.8,at 07Jan2050 07:24,2026-12-29 18:22
+SS0298_PP133_SM1_BF1_Base,partidal,Stampede3 (partidal),2231,RUNNING,1.2,,,0.2138888888888889,5.0,at 07Jan2050 06:48,2026-12-29 18:22
+SS0298_PP165_SM3_BF1_Base,partidal,Stampede3 (partidal),2236,RUNNING,1.4,,,0.24224537037037036,5.1,at 07Jan2050 10:53,2026-12-29 18:22
+SS0298_PP170_SM4_BF1_Base,partidal,Stampede3 (partidal),2237,RUNNING,1.3,,,0.25381944444444443,4.5,at 07Jan2050 12:33,2026-12-29 18:22
+SS0298_PP173_SM3_BF1_Base,partidal,Stampede3 (partidal),2238,RUNNING,1.3,,,0.24704861111111112,4.7,at 07Jan2050 11:34,2026-12-29 18:22
+SS0298_PP174_SM3_BF1_Base,partidal,Stampede3 (partidal),2239,RUNNING,1.2,,,0.23859953703703704,4.6,at 07Jan2050 10:21,2026-12-29 18:22
+SS0298_PP193_SM4_BF1_Base,partidal,Stampede3 (partidal),2244,RUNNING,1.3,,,0.2607060185185185,4.5,at 07Jan2050 13:32,2026-12-29 18:22
+SS0298_PP199_SM2_BF1_Base,partidal,Stampede3 (partidal),2245,RUNNING,1.4,,,0.2558449074074074,4.8,at 07Jan2050 12:50,2026-12-29 18:22
+SS0298_PP206_SM2_BF1_Base,partidal,Stampede3 (partidal),2246,RUNNING,1.3,,,0.24722222222222223,4.7,at 07Jan2050 11:36,2026-12-29 18:22
+SS0298_PP208_SM2_BF1_Base,partidal,Stampede3 (partidal),2247,RUNNING,1.2,,,0.23616898148148147,4.7,at 07Jan2050 10:00,2026-12-29 18:22
+SS0298_PP230_SM4_BF1_Base,partidal,Stampede3 (partidal),2252,RUNNING,1.1,,,0.21730324074074076,4.9,at 07Jan2050 07:17,2026-12-29 18:22
+SS0298_PP231_SM5_BF1_Base,partidal,Stampede3 (partidal),2253,RUNNING,1.1,,,0.22783564814814813,4.6,at 07Jan2050 08:48,2026-12-29 18:22
+SS0298_PP235_SM4_BF1_Base,partidal,Stampede3 (partidal),2254,RUNNING,1.0,,,0.20271990740740742,4.8,at 07Jan2050 05:11,2026-12-29 18:22
+SS0298_PP239_SM2_BF1_Base,partidal,Stampede3 (partidal),2255,RUNNING,1.0,,,0.2013888888888889,4.9,at 07Jan2050 05:00,2026-12-29 18:22
+SS0298_PP255_SM4_BF1_Base,partidal,Stampede3 (partidal),2260,RUNNING,1.2,,,0.2157986111111111,5.0,at 07Jan2050 07:04,2026-12-29 18:22
+SS0298_PP258_SM4_BF1_Base,partidal,Stampede3 (partidal),2261,RUNNING,1.1,,,0.21753472222222223,4.8,at 07Jan2050 07:19,2026-12-29 18:22
+SS0298_PP262_SM4_BF1_Base,partidal,Stampede3 (partidal),2262,RUNNING,1.0,,,0.18813657407407405,5.1,at 07Jan2050 03:05,2026-12-29 18:22
+SS0298_PP264_SM4_BF1_Base,partidal,Stampede3 (partidal),2263,RUNNING,0.9333333333333333,,,0.1826388888888889,5.0,at 07Jan2050 02:18,2026-12-29 18:22
+SS0298_PP286_SM4_BF1_Base,partidal,Stampede3 (partidal),2268,PRE-PROC,,,,,,Run RAS-Configure (HEC-RAS not started),2026-12-29 18:22
+SS0298_PP322_SM2_BF1_Base,partidal,Stampede3 (partidal),2276,PRE-PROC,,,,,,Run RAS-Configure (HEC-RAS not started),2026-12-29 18:22
+SS0413_PP449_SM3_BF1_Base,partidal,Stampede3 (partidal),2164,RUNNING,1.5,,,0.22270114942528735,6.0,at 07Jan2050 14:45,2026-12-29 18:22
+SS0413_PP450_SM3_BF1_Base,partidal,Stampede3 (partidal),2165,RUNNING,1.5,,,0.24597701149425286,5.3,at 07Jan2050 18:48,2026-12-29 18:22
+SS0413_PP453_SM2_BF1_Base,partidal,Stampede3 (partidal),2166,RUNNING,1.4,,,0.22136015325670497,5.7,at 07Jan2050 14:31,2026-12-29 18:22
+SS0413_PP454_SM1_BF1_Base,partidal,Stampede3 (partidal),2167,RUNNING,1.4,,,0.21163793103448278,5.8,at 07Jan2050 12:49,2026-12-29 18:22
+SS0413_PP460_SM1_BF1_Base,partidal,Stampede3 (partidal),2172,RUNNING,1.7,,,0.20771072796934864,7.1,at 07Jan2050 12:08,2026-12-29 18:22
+SS0413_PP461_SM4_BF1_Base,partidal,Stampede3 (partidal),2173,RUNNING,1.5,,,0.23347701149425287,5.5,at 07Jan2050 16:37,2026-12-29 18:22
+SS0413_PP462_SM2_BF1_Base,partidal,Stampede3 (partidal),2174,RUNNING,1.5,,,0.24286398467432949,5.4,at 07Jan2050 18:15,2026-12-29 18:22
+SS0413_PP463_SM2_BF1_Base,partidal,Stampede3 (partidal),2175,RUNNING,1.4,,,0.2224616858237548,5.7,at 07Jan2050 14:42,2026-12-29 18:22
+SS0413_PP471_SM1_BF1_Base,partidal,Stampede3 (partidal),2180,RUNNING,1.6,,,0.22763409961685824,6.3,at 07Jan2050 15:36,2026-12-29 18:22
+SS0413_PP473_SM4_BF1_Base,partidal,Stampede3 (partidal),2181,RUNNING,1.5,,,0.232183908045977,5.6,at 07Jan2050 16:24,2026-12-29 18:22
+SS0413_PP474_SM3_BF1_Base,partidal,Stampede3 (partidal),2182,RUNNING,1.5,,,0.19707854406130268,6.8,at 07Jan2050 10:17,2026-12-29 18:22
+SS0413_PP475_SM4_BF1_Base,partidal,Stampede3 (partidal),2183,RUNNING,1.3,,,0.21264367816091953,5.6,at 07Jan2050 13:00,2026-12-29 18:22
+SS0413_PP482_SM3_BF1_Base,partidal,Stampede3 (partidal),2188,RUNNING,1.6,,,0.2453544061302682,5.7,at 07Jan2050 18:41,2026-12-29 18:22
+SS0413_PP483_SM2_BF1_Base,partidal,Stampede3 (partidal),2189,RUNNING,1.6,,,0.2565134099616858,5.3,at 07Jan2050 20:38,2026-12-29 18:22
+SS0413_PP484_SM2_BF1_Base,partidal,Stampede3 (partidal),2190,RUNNING,1.5,,,0.19990421455938695,6.7,at 07Jan2050 10:47,2026-12-29 18:22
+SS0413_PP486_SM2_BF1_Base,partidal,Stampede3 (partidal),2191,RUNNING,1.4,,,0.22902298850574712,5.5,at 07Jan2050 15:51,2026-12-29 18:22
+SS0413_PP495_SM4_BF1_Base,partidal,Stampede3 (partidal),2196,RUNNING,1.3,,,0.20119731800766283,5.9,at 07Jan2050 11:00,2026-12-29 18:22
+SS0413_PP496_SM4_BF1_Base,partidal,Stampede3 (partidal),2197,RUNNING,1.3,,,0.20038314176245212,5.8,at 07Jan2050 10:52,2026-12-29 18:22
+SS0413_PP497_SM3_BF1_Base,partidal,Stampede3 (partidal),2198,RUNNING,1.3,,,0.2086206896551724,5.8,at 07Jan2050 12:18,2026-12-29 18:22
+SS0413_PP499_SM1_BF1_Base,partidal,Stampede3 (partidal),2199,RUNNING,1.3,,,0.20579501915708812,5.6,at 07Jan2050 11:48,2026-12-29 18:22
+SS0234_PP027_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),1,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP040_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),2,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP061_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),3,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP072_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),4,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP087_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),5,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP090_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),6,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP110_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),7,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP126_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),8,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP127_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),9,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP140_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),10,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP155_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),11,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP157_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),12,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP161_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),13,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP187_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),14,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP203_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),15,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP208_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),16,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP209_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),17,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP220_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),18,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP224_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),19,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP230_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),20,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP268_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),21,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP272_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),22,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP282_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),23,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP314_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),24,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP321_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),25,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP322_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),26,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP324_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),27,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP326_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),28,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP354_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),29,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP355_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),30,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP361_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),31,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP368_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),32,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP391_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),33,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP416_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),34,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP436_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),35,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP438_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),36,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP443_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),37,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP454_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),38,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP469_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),39,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP485_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),40,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP488_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),41,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0234_PP492_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),42,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP018_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),43,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP023_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),44,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP030_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),45,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP041_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),46,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP042_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),47,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP043_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),48,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP049_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),49,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP050_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),50,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP063_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),51,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP080_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),52,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP081_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),53,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP082_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),54,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP106_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),55,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP109_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),56,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP133_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),57,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP184_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),58,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP187_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),59,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP193_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),60,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP247_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),61,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP250_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),62,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP255_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),63,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP258_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),64,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP264_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),65,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP298_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),66,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP300_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),67,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP331_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),68,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP341_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),69,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP343_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),70,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP354_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),71,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP354_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),72,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP361_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),73,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP367_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),74,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP369_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),75,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP380_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),76,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP392_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),77,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP400_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),78,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP423_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),79,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP444_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),80,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0297_PP496_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),81,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP031_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),82,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP111_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),83,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP130_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),84,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP138_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),85,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP140_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),86,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP161_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),87,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP162_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),88,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP164_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),89,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP168_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),90,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP205_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),91,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP207_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),92,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP215_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),93,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP220_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),94,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP295_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),95,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP303_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),96,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP318_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),97,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP336_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),98,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP344_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),99,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP354_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),100,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP364_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),101,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP370_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),102,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP383_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),103,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP402_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),104,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP425_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),105,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP463_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),106,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP469_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),107,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0226_PP492_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),108,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP021_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),109,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP150_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),110,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP157_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),111,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP163_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),112,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP164_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),113,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP186_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),114,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP195_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),115,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP204_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),116,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP208_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),117,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP232_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),118,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP284_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),119,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP287_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),120,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP294_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),121,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP314_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),122,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP357_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),123,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP369_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),124,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP398_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),125,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP411_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),126,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP419_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),127,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP423_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),128,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP438_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),129,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP447_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),130,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0082_PP454_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),131,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP024_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),132,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP026_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),133,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP040_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),134,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP048_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),135,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP062_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),136,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP076_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),137,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP096_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),138,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP106_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),139,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP126_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),140,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP129_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),141,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP141_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),142,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP145_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),143,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP150_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),144,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP165_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),145,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP168_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),146,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP175_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),147,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP187_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),148,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP216_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),149,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP255_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),150,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP259_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),151,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP277_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),152,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP318_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),153,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP327_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),154,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP331_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),155,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP338_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),156,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP346_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),157,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP354_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),158,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP364_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),159,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP367_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),160,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP384_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),161,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP387_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),162,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP430_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),163,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP438_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),164,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP440_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),165,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP441_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),166,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP444_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),167,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP452_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),168,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP453_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),169,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP463_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),170,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP482_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),171,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP489_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),172,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0248_PP490_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),173,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP021_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),174,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP022_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),175,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP023_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),176,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP026_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),177,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP030_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),178,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP031_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),179,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP032_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),180,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP062_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),181,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP075_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),182,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP082_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),183,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP085_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),184,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP098_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),185,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP103_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),186,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP112_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),187,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP131_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),188,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP132_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),189,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP155_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),190,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP163_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),191,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP176_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),192,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP179_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),193,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP181_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),194,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP186_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),195,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP192_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),196,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP198_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),197,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP206_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),198,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP209_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),199,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP217_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),200,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP227_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),201,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP240_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),202,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP262_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),203,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP275_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),204,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP280_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),205,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP283_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),206,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP294_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),207,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP302_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),208,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP309_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),209,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP315_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),210,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP328_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),211,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP332_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),212,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP345_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),213,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP354_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),214,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP373_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),215,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP377_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),216,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP381_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),217,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP387_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),218,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP392_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),219,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP402_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),220,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP424_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),221,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP447_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),222,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP458_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),223,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP482_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),224,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0494_PP490_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),225,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP040_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),226,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP053_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),227,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP064_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),228,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP149_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),229,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP150_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),230,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP193_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),231,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP194_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),232,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP198_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),233,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP211_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),234,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP212_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),235,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP279_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),236,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP345_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),237,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP364_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),238,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP372_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),239,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP441_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),240,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0645_PP457_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),241,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP008_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),242,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP049_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),243,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP050_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),244,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP075_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),245,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP109_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),246,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP110_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),247,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP151_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),248,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP156_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),249,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP159_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),250,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP162_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),251,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP166_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),252,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP181_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),253,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP198_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),254,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP208_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),255,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP237_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),256,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP252_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),257,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP270_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),258,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP278_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),259,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP283_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),260,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP300_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),261,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP343_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),262,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP349_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),263,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP360_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),264,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP367_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),265,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP376_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),266,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP392_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),267,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP400_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),268,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP402_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),269,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP441_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),270,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP448_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),271,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP473_SM3_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),272,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0290_PP482_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),273,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0131_PP003_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),274,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0131_PP035_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),275,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0131_PP045_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),276,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0131_PP062_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),277,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0131_PP072_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),278,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0131_PP081_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),279,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0131_PP096_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),280,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0131_PP097_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),281,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0131_PP106_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),282,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0131_PP108_SM4_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),283,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0131_PP134_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),284,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0131_PP138_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),285,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0131_PP147_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),286,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0131_PP159_SM2_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),287,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0148_PP345_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),3384,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0479_PP302_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),1341,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0347_PP270_SM5_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),1015,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
+SS0619_PP050_SM1_BF1_Base,akhalid_twi,Stampede3 (akhalid_twi),1875,QUEUED,,,,,,waiting in the queue,2026-12-29 18:22
