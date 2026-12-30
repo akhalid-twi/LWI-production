@@ -10,7 +10,8 @@ import data
 import ui
 
 ROOT_DIR = r"https://raw.githubusercontent.com/akhalid-twi/LWI-production/refs/heads/main/assets"
-SCENARIOS = {"nontc_synthetic_base": "Synthetic Non-TC - BASE - NO SLR"}
+SCENARIOS = {"nontc_synthetic_base": "Synthetic Non-TC - BASE - NO SLR",
+             "os_base_stagefix": "Optimal Sample TC - BASE - StageFix rerun (corrected coastal stage)"}
 ACTIVE = ["RUNNING", "PRE-PROC", "POST-PROC", "QUEUED", "STOPPED", "FAILED"]
 
 st.set_page_config(page_title="LWI Live Progress", page_icon="📡", layout="wide")
@@ -49,7 +50,10 @@ ui.raw('<div class="lwi-card"><div class="lwi-kpis">' + "".join([
 ]) + "</div></div>")
 
 # --- per platform ---
-region = prog["Directory"].astype(str).str.extract(r"syn_event_([A-Za-z]+)_", expand=False).fillna("Other")
+# group: non-TC storms by region (syn_event_<Region>_...), TC storms by soil-moisture class (SS####_PP###_SM#_...)
+_dir = prog["Directory"].astype(str)
+region = (_dir.str.extract(r"syn_event_([A-Za-z]+)_", expand=False)
+          .fillna(_dir.str.extract(r"_(SM\d)_", expand=False)).fillna("Other"))
 by_plat = (prog[prog.Status.isin(ACTIVE)].assign(Region=region).groupby(["Platform", "Region", "Status"]).size()
            .unstack(fill_value=0).reindex(columns=ACTIVE, fill_value=0))
 if len(by_plat):
@@ -68,7 +72,7 @@ view = prog[prog.Status.isin(status_pick) & prog.Platform.isin(plat_pick) & regi
 view["Region"] = region[view.index]
 view["Progress"] = view["Progress"] * 100                                  # 0-1 -> percent
 view["Storm"] = (view["Directory"].str.replace("syn_event_", "", regex=False)
-                 .str.replace("_SM3_BF1_Base", "", regex=False))
+                 .str.replace("_SM3_BF1_Base", "", regex=False).str.replace("_BF1_Base", "", regex=False))
 order = {"RUNNING": 0, "POST-PROC": 1, "PRE-PROC": 2, "QUEUED": 3, "STOPPED": 4, "FAILED": 5}
 view = view.assign(_o=view.Status.map(order)).sort_values(["_o", "Done in (h)"], na_position="last").drop(columns="_o")
 

@@ -98,6 +98,14 @@ SCENARIOS = {
         "completion_date_actual": datetime(2026, 12, 5),
         "total_simulations": 10277,  # all non-TC regions; per-region targets in REGION_TOTALS
     },
+    "os_base_stagefix": {
+        "title": "Optimal Sample - BASE - StageFix rerun (corrected coastal stage)",
+        "category": "Tropical Cyclones",
+        "start_date": datetime(2026, 12, 29),
+        "completion_date_projected": datetime(2027, 1, 8),
+        "completion_date_actual": datetime(2027, 1, 8),
+        "total_simulations": 10000,  # tier 1 (rows 0-1875, >= 100-yr) and tier 2 first; tiers 3-4 after the SU supplement
+    },
 
 }
 
@@ -156,8 +164,11 @@ def load_merged_dataframe(scenario_key: str) -> pd.DataFrame:
     df_basic["_index"] = df_basic["Directory"]
     df_basic = df_basic.set_index("_index")
 
-    # Load HDF summary (uses 'folder' as index)
-    df_hdf = data.hdf(scenario_key)
+    # Load HDF summary (uses 'folder' as index); it only exists once a storm has finished
+    try:
+        df_hdf = data.hdf(scenario_key)
+    except FileNotFoundError:
+        df_hdf = pd.DataFrame()
 
     # Merge HDF-derived metrics into df_basic
     # We assign by aligned index; ensure the indices match logically
