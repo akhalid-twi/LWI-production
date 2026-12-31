@@ -1,3 +1,5 @@
 Directory,Status,Duration,SUs,Failure Reason,Vol Error (AF),Vol Error (%),Max WSEL Err,Start Time,End Time,Failure Info,Max WSE (ft),Max Depth (ft),Max Velocity (ft/s),Max Volume (ft^3),Max Flow Balance (ft^3/s),Max Stage BC (ft),Max Inflow BC (cfs),Max Cum PRCP (inc),Max Cum PRCP (in),Platform
 SS0234_PP015_SM3_BF1_Base,Not started,N/A,0,,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,,N/A,-
-SS0619_PP050_SM1_BF1_Base,Not started,N/A,0,,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,,N/A,-
+SS0263_PP012_SM4_BF1_Base,Running,N/A,0,,N/A,N/A,N/A,Dec 30 18:17,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,,N/A,Stampede3 (pranavesh_panakkal)
+SS0270_PP134_SM1_BF1_Base,Running,N/A,0,,N/A,N/A,N/A,Dec 30 18:13,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,,N/A,Stampede3 (muthuns)
+SS0619_PP050_SM1_BF1_Base,Running,N/A,0,,N/A,N/A,N/A,Dec 30 21:25,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,,N/A,Stampede3 (akhalid_twi)
